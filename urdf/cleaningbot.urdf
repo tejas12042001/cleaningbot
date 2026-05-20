@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="cleaningbot">
+    <link name="Cleaning_Module-v9">
+        <inertial>
+            <origin xyz="-0.003486876048384533 -4.914023273805997e-06 -0.015062631733272176" rpy="0.0 -0.0 0.0" />
+            <mass value="0.040346766826957606" />
+            <inertia ixx="6.411159251301644e-05" iyy="4.655806039940724e-06" izz="6.819570522037134e-05" ixy="6.913253096446839e-10" iyz="-8.671478592816253e-11" ixz="-1.1530582042591434e-07" />
+        </inertial>
+        <visual name="Cleaning_Module-v9_visual">
+            <origin xyz="-0.010002068334374508 4.440892098500626e-18 -0.018000000044703483" rpy="0.0 -0.0 -1.5707963267948966" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/Cleaning_Module-v9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Cleaning_Module-v9_collision">
+            <origin xyz="-0.010002068334374508 4.440892098500626e-18 -0.018000000044703483" rpy="0.0 -0.0 -1.5707963267948966" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/Cleaning_Module-v9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="base_link-v9">
+        <inertial>
+            <origin xyz="-0.00027671187840129713 -1.2443682818202994e-17 0.012567830658875498" rpy="0.0 0.0 0.0" />
+            <mass value="0.9866997297595564" />
+            <inertia ixx="0.0007056936551992746" iyy="0.002635065108882209" izz="0.0032447668542154944" ixy="-9.788567600858936e-19" iyz="-1.5431006785985956e-19" ixz="-5.814141483449282e-06" />
+        </inertial>
+        <visual name="base_link-v9_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/base_link-v9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_link-v9_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/base_link-v9.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="Internal_Payload-v3">
+        <inertial>
+            <origin xyz="0.020772031193879145 7.280132991719131e-17 0.01861467713715075" rpy="0.0 -0.0 0.0" />
+            <mass value="0.880977735077592" />
+            <inertia ixx="0.00021357050418895204" iyy="0.0005360429648449002" izz="0.000542443880305631" ixy="2.087129952867925e-19" iyz="8.421894607474683e-20" ixz="2.056963862087538e-05" />
+        </inertial>
+        <visual name="Internal_Payload-v3_visual">
+            <origin xyz="0.0 -4.440892098500626e-18 0.0" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/Internal_Payload-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="Internal_Payload-v3_collision">
+            <origin xyz="0.0 -4.440892098500626e-18 0.0" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/Internal_Payload-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="frontleftwheel-v2">
+        <inertial>
+            <origin xyz="-8.01225752411483e-14 -4.440892098500626e-18 -0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644838e-05" iyy="4.498100771551099e-05" izz="7.747512672583395e-05" ixy="-2.0328790734103208e-20" iyz="0.0" ixz="5.421010862427522e-20" />
+        </inertial>
+        <visual name="frontleftwheel-v2_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="3.141592653589793 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/frontleftwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="frontleftwheel-v2_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="3.141592653589793 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/frontleftwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="backleftwheel-v2">
+        <inertial>
+            <origin xyz="-8.01225752411483e-14 -4.440892098500626e-18 -0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644838e-05" iyy="4.49810077155111e-05" izz="7.747512672583404e-05" ixy="-3.3881317890172014e-20" iyz="0.0" ixz="-2.710505431213761e-20" />
+        </inertial>
+        <visual name="backleftwheel-v2_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="3.141592653589793 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/backleftwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="backleftwheel-v2_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="3.141592653589793 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/backleftwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="frontrightwheel-v2">
+        <inertial>
+            <origin xyz="-8.01225752411483e-14 2.0650148258027913e-16 -0.013499999999999988" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.4981007766448e-05" iyy="4.4981007715511425e-05" izz="7.74751267258339e-05" ixy="-1.2784776492677508e-16" iyz="1.3552527156068805e-20" ixz="5.421010862427522e-20" />
+        </inertial>
+        <visual name="frontrightwheel-v2_visual">
+            <origin xyz="0.0 0.0 -0.026999999999999986" rpy="0.0 -0.0 -0.00251018355062297" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/frontrightwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="frontrightwheel-v2_collision">
+            <origin xyz="0.0 0.0 -0.026999999999999986" rpy="0.0 -0.0 -0.00251018355062297" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/frontrightwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="backrightwheel-v2">
+        <inertial>
+            <origin xyz="-8.01225752411483e-14 4.440892098500626e-18 -0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644838e-05" iyy="4.49810077155111e-05" izz="7.747512672583404e-05" ixy="3.3881317890172014e-20" iyz="1.3552527156068805e-20" ixz="-8.131516293641283e-20" />
+        </inertial>
+        <visual name="backrightwheel-v2_visual">
+            <origin xyz="0.0 0.0 -0.026999999999999993" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/backrightwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="backrightwheel-v2_collision">
+            <origin xyz="0.0 0.0 -0.026999999999999993" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/backrightwheel-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="base_scan-v2">
+        <inertial>
+            <origin xyz="8.881784197001253e-18 -1.9851071208880873e-18 0.035714285714285726" rpy="0.0 -0.0 0.0" />
+            <mass value="0.14844025288211773" />
+            <inertia ixx="6.464598257957207e-05" iyy="6.46459825795712e-05" izz="2.7302403655103257e-05" ixy="1.5347723092418165e-20" iyz="1.2058925286899997e-20" ixz="-5.421010862427522e-20" />
+        </inertial>
+        <visual name="base_scan-v2_visual">
+            <origin xyz="0.0 -7.154770603139898e-18 4.440892098500626e-18" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/base_scan-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_scan-v2_collision">
+            <origin xyz="0.0 -7.154770603139898e-18 4.440892098500626e-18" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/base_scan-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="brush_plate-v4">
+        <inertial>
+            <origin xyz="-8.881784197001253e-18 7.531951138272782e-14 0.00394055176869246" rpy="0.0 -0.0 0.0" />
+            <mass value="0.12839612674801074" />
+            <inertia ixx="5.4548811935829016e-05" iyy="1.6927861206765754e-05" izz="6.715881893529148e-05" ixy="-3.577018169899197e-20" iyz="-8.274476810694196e-17" ixz="1.3552527156068805e-20" />
+        </inertial>
+        <visual name="brush_plate-v4_visual">
+            <origin xyz="0.0 4.4408920985006324e-18 0.005000000000000004" rpy="3.141592653589793 -0.0 1.5707963267948966" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/brush_plate-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="brush_plate-v4_collision">
+            <origin xyz="0.0 4.4408920985006324e-18 0.005000000000000004" rpy="3.141592653589793 -0.0 1.5707963267948966" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/brush_plate-v4.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="right_brush-v2">
+        <inertial>
+            <origin xyz="-3.730349362740526e-16 -3.8191672047105384e-16 0.0020355336972880124" rpy="0.0 -0.0 0.0" />
+            <mass value="0.02758133297017988" />
+            <inertia ixx="2.0776257961114003e-06" iyy="2.0776257961115053e-06" izz="4.041075643305026e-06" ixy="-1.6940658945086007e-19" iyz="5.082197683525802e-21" ixz="3.3881317890172014e-21" />
+        </inertial>
+        <visual name="right_brush-v2_visual">
+            <origin xyz="-8.881784197001253e-18 -2.2204460492503132e-17 4.440892098500626e-18" rpy="0.0 -0.0 2.465190328815662e-32" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/right_brush-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="right_brush-v2_collision">
+            <origin xyz="-8.881784197001253e-18 -2.2204460492503132e-17 4.440892098500626e-18" rpy="0.0 -0.0 2.465190328815662e-32" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/right_brush-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="left_brush-v1">
+        <inertial>
+            <origin xyz="-3.730349362740526e-16 -3.3306690738754696e-16 0.0020355336972879856" rpy="0.0 -0.0 0.0" />
+            <mass value="0.02758133297017988" />
+            <inertia ixx="2.0776257961114003e-06" iyy="2.077625796111519e-06" izz="4.041075643305053e-06" ixy="-1.6601845766184287e-19" iyz="5.082197683525802e-21" ixz="6.264292289278584e-53" />
+        </inertial>
+        <visual name="left_brush-v1_visual">
+            <origin xyz="-8.881784197001253e-18 3.1086244689504386e-17 -2.2204460492503132e-17" rpy="-7.888609052210111e-31 -0.0 -2.465190328815662e-32" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/left_brush-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="left_brush-v1_collision">
+            <origin xyz="-8.881784197001253e-18 3.1086244689504386e-17 -2.2204460492503132e-17" rpy="-7.888609052210111e-31 -0.0 -2.465190328815662e-32" />
+            <geometry>
+                <mesh filename="package://cleaningbot/meshes/left_brush-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="base_link-v9_Rigid-2" type="fixed">
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="Cleaning_Module-v9" />
+    </joint>
+    <joint name="base_link-v9_Rigid-3" type="fixed">
+        <origin xyz="0.0 0.0 0.025" rpy="0.0 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="Internal_Payload-v3" />
+    </joint>
+    <joint name="base_link-v9_Revolute-4" type="continuous">
+        <origin xyz="-0.045 -0.065 0.0125" rpy="1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="frontleftwheel-v2" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v9_Revolute-5" type="continuous">
+        <origin xyz="0.045 -0.065 0.0125" rpy="1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="backleftwheel-v2" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v9_Revolute-6" type="continuous">
+        <origin xyz="-0.045 0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="frontrightwheel-v2" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v9_Revolute-7" type="continuous">
+        <origin xyz="0.045 0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="backrightwheel-v2" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v9_Rigid-8" type="fixed">
+        <origin xyz="-0.055 0.0 0.024" rpy="0.0 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="base_scan-v2" />
+    </joint>
+    <joint name="base_link-v9_Rigid-9" type="fixed">
+        <origin xyz="0.05 0.0 0.001" rpy="3.141592653589793 -0.0 0.0" />
+        <parent link="base_link-v9" />
+        <child link="brush_plate-v4" />
+    </joint>
+    <joint name="brush_plate-v4_Revolute-10" type="continuous">
+        <origin xyz="0.0 -0.02 0.02" rpy="0.0 -0.0 1.232595164407831e-32" />
+        <parent link="brush_plate-v4" />
+        <child link="right_brush-v2" />
+        <axis xyz="0.0 -0.0 1.0" />
+    </joint>
+    <joint name="brush_plate-v4_Revolute-12" type="continuous">
+        <origin xyz="0.0 0.02 0.02" rpy="0.0 -0.0 1.232595164407831e-32" />
+        <parent link="brush_plate-v4" />
+        <child link="left_brush-v1" />
+        <axis xyz="0.0 -0.0 1.0" />
+    </joint>
+    <gazebo>
+        <plugin name="differential_drive_controller" filename="libgazebo_ros_diff_drive.so">
+            <left_joint>base_link-v9_Revolute-5</left_joint>
+            <right_joint>base_link-v9_Revolute-7</right_joint>
+            <wheel_separation>0.13</wheel_separation>  <wheel_diameter>0.075</wheel_diameter>   <max_wheel_torque>15</max_wheel_torque>
+            <max_wheel_acceleration>1.0</max_wheel_acceleration>
+            <command_topic>cmd_vel</command_topic>
+            <odometry_topic>odom</odometry_topic>
+            <odometry_frame>odom</odometry_frame>
+            <robot_base_frame>base_link-v9</robot_base_frame>
+            <publish_odom>true</publish_odom>
+            <publish_odom_tf>true</publish_odom_tf>
+            <publish_wheel_tf>true</publish_wheel_tf>
+        </plugin>
+    </gazebo>
+
+    <gazebo reference="base_scan-v2">
+        <sensor type="ray" name="laser_sensor">
+            <pose>0 0 0 0 0 0</pose>
+            <visualize>true</visualize>
+            <update_rate>10</update_rate>
+            <ray>
+                <scan>
+                    <horizontal>
+                        <samples>360</samples>
+                        <resolution>1</resolution>
+                        <min_angle>-3.141592</min_angle>
+                        <max_angle>3.141592</max_angle>
+                    </horizontal>
+                </scan>
+                <range>
+                    <min>0.15</min> <max>12.0</max>
+                    <resolution>0.01</resolution>
+                </range>
+            </ray>
+            <plugin name="gazebo_ros_laser_controller" filename="libgazebo_ros_ray_sensor.so">
+                <ros>
+                    <argument>~/out:=scan</argument>
+                </ros>
+                <output_type>sensor_msgs/LaserScan</output_type>
+                <frame_name>base_scan-v2</frame_name>
+            </plugin>
+        </sensor>
+    </gazebo>
+</robot>
